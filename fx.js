@@ -166,7 +166,7 @@ const FX = (() => {
     document.querySelector("#paletaLista .op.on")?.scrollIntoView({ block: "nearest" });
   }
   function abrirPaleta(txt = "") { pal.hidden = false; pin.value = txt; sel = 0; desenharPaleta(); setTimeout(() => pin.focus(), 20); }
-  function fecharPaleta() { pal.hidden = true; }
+  function fecharPaleta() { pal.hidden = true; pin.blur(); }
   function executar() {
     const r = rapido(pin.value);
     if (r) {

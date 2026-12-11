@@ -1,6 +1,6 @@
 ﻿// Service worker do FinOS: funciona offline e pega a versão nova quando houver internet.
 // Só mexe nos caches "finos-*" — o app do iPhone (mesmo domínio) usa outro cache e não é afetado.
-const CACHE = "finos-v3";
+const CACHE = "finos-v4";
 const FILES = ["./", "./index.html", "./site.css", "./motor.js", "./ia.js", "./fx.js", "./nuvem.js", "./config.js", "./site.js", "./manifest.webmanifest",
   "./logo.svg", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./apple-touch-icon.png"];
 self.addEventListener("install", (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES))); self.skipWaiting(); });
